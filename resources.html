@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ressources et fiches pratiques du Centre de Gestion Agréé - Ivoire Expert Consulting. Accédez à des articles, des FAQ et des guides pratiques.">
+    <title>Ressources - Centre de Gestion Agréé | Ivoire Expert Consulting</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        .article-card {
+            background-color: var(--light-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .article-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .article-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .article-content {
+            padding: 25px;
+        }
+        
+        .article-date {
+            color: var(--primary-color);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .article-title {
+            margin-bottom: 15px;
+        }
+        
+        .article-excerpt {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .read-more {
+            color: var(--primary-color);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+        }
+        
+        .read-more i {
+            margin-left: 5px;
+            transition: transform 0.3s ease;
+        }
+        
+        .article-card:hover .read-more i {
+            transform: translateX(5px);
+        }
+        
+        .faq-section {
+            margin-top: 60px;
+        }
+        
+        .faq-item {
+            background-color: var(--gray-color);
+            border-radius: 8px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background-color: #e8e8e8;
+        }
+        
+        .faq-icon {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+        
+        .faq-answer-content {
+            padding: 0 20px 20px 20px;
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo Centre de Gestion Agréé - Ivoire Expert Consulting">
+                <div class="logo-text">
+                    <span class="logo-name">Centre de Gestion Agréé</span>
+                    <span class="logo-tagline">Ivoire Expert Consulting</span>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Prestations</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="resources.html" class="active">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Page Banner -->
+    <section class="hero" style="padding: 120px 0 60px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Ressources et Guides Pratiques</h1>
+                <p>Découvrez nos fiches pratiques, articles et FAQ pour vous aider dans la gestion de votre entreprise.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Articles Section -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Derniers Articles</h2>
+                <p>Restez informé des dernières actualités et conseils en matière de gestion d'entreprise</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="images/article-1.jpg" alt="Les étapes clés de la création d'entreprise">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-date"><i class="fas fa-calendar"></i> 15 octobre 2025</div>
+                        <h3 class="article-title">Les étapes clés de la création d'entreprise</h3>
+                        <p class="article-excerpt">Découvrez les différentes étapes essentielles pour créer votre entreprise en Côte d'Ivoire de manière légale et efficace...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="images/article-2.jpg" alt="Optimisation fiscale légale">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-date"><i class="fas fa-calendar"></i> 12 octobre 2025</div>
+                        <h3 class="article-title">Optimisation fiscale légale pour votre entreprise</h3>
+                        <p class="article-excerpt">Apprenez comment optimiser votre situation fiscale de manière légale et responsable pour minimiser votre charge fiscale...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="images/article-3.jpg" alt="Gestion comptable pour TPE">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-date"><i class="fas fa-calendar"></i> 8 octobre 2025</div>
+                        <h3 class="article-title">Gestion comptable simplifiée pour les TPE</h3>
+                        <p class="article-excerpt">Découvrez comment mettre en place une gestion comptable efficace et simplifiée pour votre petite entreprise...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="images/article-4.jpg" alt="Droits et obligations du salarié">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-date"><i class="fas fa-calendar"></i> 5 octobre 2025</div>
+                        <h3 class="article-title">Droits et obligations du salarié en Côte d'Ivoire</h3>
+                        <p class="article-excerpt">Comprendre les droits et obligations des salariés selon le code du travail ivoirien pour une gestion RH optimale...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="images/article-5.jpg" alt="Conformité CNPS">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-date"><i class="fas fa-calendar"></i> 1er octobre 2025</div>
+                        <h3 class="article-title">Tout savoir sur la CNPS et les cotisations sociales</h3>
+                        <p class="article-excerpt">Guide complet sur les obligations vis-à-vis de la Caisse Nationale de Prévoyance Sociale (CNPS) en Côte d'Ivoire...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="images/article-6.jpg" alt="Audit et contrôle interne">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-date"><i class="fas fa-calendar"></i> 28 septembre 2025</div>
+                        <h3 class="article-title">L'importance de l'audit et du contrôle interne</h3>
+                        <p class="article-excerpt">Découvrez comment l'audit et le contrôle interne peuvent renforcer la gouvernance et la performance de votre entreprise...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section style="background-color: var(--gray-color);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Questions Fréquemment Posées</h2>
+                <p>Trouvez les réponses aux questions les plus courantes sur nos services et la gestion d'entreprise</p>
+            </div>
+            
+            <div class="faq-section" style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <span>Quels sont les documents nécessaires pour créer mon entreprise?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Pour créer votre entreprise en Côte d'Ivoire, vous aurez généralement besoin de:</p>
+                            <ul style="margin-left: 20px; margin-top: 10px;">
+                                <li>Une pièce d'identité valide</li>
+                                <li>Un justificatif de domicile</li>
+                                <li>Un extrait de naissance</li>
+                                <li>Une attestation de non-faillite</li>
+                                <li>Vos statuts sociaux (dûment rédigés)</li>
+                                <li>Une déclaration de conformité</li>
+                            </ul>
+                            <p style="margin-top: 15px;">Notre équipe peut vous aider à rassembler tous ces documents et à suivre les démarches nécessaires.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Combien coûte le visa fiscal?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Le coût du visa fiscal dépend de plusieurs facteurs, notamment:</p>
+                            <ul style="margin-left: 20px; margin-top: 10px;">
+                                <li>La taille de votre entreprise</li>
+                                <li>La complexité de votre activité</li>
+                                <li>Le volume de transactions</li>
+                                <li>Les déclarations fiscales à valider</li>
+                            </ul>
+                            <p style="margin-top: 15px;">Nos tarifs commencent à partir de 60 000 FCFA. Nous vous proposons un devis personnalisé après évaluation de votre situation.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quelle est la différence entre un expert-comptable et un centre de gestion agréé?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Un Centre de Gestion Agréé (CGA) est une structure spécialisée dans l'assistance comptable et fiscale des TPE/PME. Contrairement aux experts-comptables, les CGA proposent:</p>
+                            <ul style="margin-left: 20px; margin-top: 10px;">
+                                <li>Des tarifs généralement plus accessibles</li>
+                                <li>Une approche adaptée aux petites structures</li>
+                                <li>Un suivi comptable régulier</li>
+                                <li>Des conseils en gestion et optimisation</li>
+                            </ul>
+                            <p style="margin-top: 15px;">Ivoire Expert Consulting combine l'expertise d'un expert-comptable avec l'accessibilité d'un CGA.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Peut-on sous-traiter la comptabilité de mon entreprise?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Oui, absolument! La sous-traitance comptable est courante et permet à votre entreprise de:</p>
+                            <ul style="margin-left: 20px; margin-top: 10px;">
+                                <li>Se concentrer sur son cœur de métier</li>
+                                <li>Réduire ses coûts fixes</li>
+                                <li>Bénéficier de l'expertise de professionnels</li>
+                                <li>Assurer la conformité réglementaire</li>
+                            </ul>
+                            <p style="margin-top: 15px;">Nous proposons des formules de comptabilité sous-traitée adaptées à votre activité et votre budget.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quels délais pour obtenir mes états financiers?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Le délai d'établissement des états financiers dépend de plusieurs facteurs:</p>
+                            <ul style="margin-left: 20px; margin-top: 10px;">
+                                <li>La qualité des documents fournis</li>
+                                <li>La complexité de votre comptabilité</li>
+                                <li>Le volume de transactions</li>
+                                <li>Votre charge de travail administrative</li>
+                            </ul>
+                            <p style="margin-top: 15px;">En général, nous produisons vos états financiers dans les 2 à 4 semaines après réception de tous les documents nécessaires. Des délais plus courts peuvent être convenus en cas de besoin urgent.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Practical Guides Section -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Fiches Pratiques</h2>
+                <p>Téléchargez nos guides pratiques et fiches d'information</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="background-color: var(--secondary-color);">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Guide de création d'entreprise</h3>
+                        <p>Un guide complet pour vous accompagner dans chaque étape de la création de votre entreprise.</p>
+                        <a href="#" class="service-link"><i class="fas fa-download"></i> Télécharger</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon" style="background-color: var(--secondary-color);">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Checklist comptable annuelle</h3>
+                        <p>Une checklist pour vous assurer que vous n'oubliez aucune obligation comptable annuelle.</p>
+                        <a href="#" class="service-link"><i class="fas fa-download"></i> Télécharger</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon" style="background-color: var(--secondary-color);">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Modèle de contrat de travail</h3>
+                        <p>Un modèle de contrat de travail conforme à la législation ivoirienne.</p>
+                        <a href="#" class="service-link"><i class="fas fa-download"></i> Télécharger</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon" style="background-color: var(--secondary-color);">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Guide fiscal 2025</h3>
+                        <p>Les principales obligations fiscales pour votre entreprise en 2025.</p>
+                        <a href="#" class="service-link"><i class="fas fa-download"></i> Télécharger</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon" style="background-color: var(--secondary-color);">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Gestion de la CNPS</h3>
+                        <p>Un guide pratique pour gérer vos obligations vis-à-vis de la CNPS.</p>
+                        <a href="#" class="service-link"><i class="fas fa-download"></i> Télécharger</a>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon" style="background-color: var(--secondary-color);">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Modèle de business plan</h3>
+                        <p>Un modèle de business plan pour structurer votre projet entrepreneurial.</p>
+                        <a href="#" class="service-link"><i class="fas fa-download"></i> Télécharger</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter Section -->
+    <section style="background-color: var(--primary-color); color: var(--light-color); text-align: center; padding: 80px 0;">
+        <div class="container">
+            <h2 style="color: var(--light-color);">Restez informé</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Inscrivez-vous à notre newsletter pour recevoir nos derniers articles et conseils directement dans votre boîte mail.</p>
+            <form style="display: flex; max-width: 500px; margin: 0 auto; gap: 10px;">
+                <input type="email" placeholder="Votre adresse email" required style="flex: 1; padding: 12px 15px; border: none; border-radius: 4px;">
+                <button type="submit" class="btn" style="background-color: var(--light-color); color: var(--primary-color);">S'inscrire</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-about">
+                <img src="images/logo-white.png" alt="Logo Centre de Gestion Agréé - Ivoire Expert Consulting" class="footer-logo">
+                <p>Centre de Gestion Agréé - Ivoire Expert Consulting propose des prestations de gestion et d'accompagnement comptable, fiscal, social et juridique destinées aux TPE/PME et porteurs de projets.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-title">Liens rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Prestations</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="resources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="legal.html">Mentions légales</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-title">Contact</h3>
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <p>Abidjan, Côte d'Ivoire</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <a href="tel:+2250141529922">01.41.52.99.22</a>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <a href="mailto:contact@cgaivoireexpert.ci">contact@cgaivoireexpert.ci</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Centre de Gestion Agréé - Ivoire Expert Consulting. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const item = this.closest('.faq-item');
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les prestations du Centre de Gestion Agréé - Ivoire Expert Consulting: états financiers, visa fiscal, assistance comptable, création d'entreprise, assistance juridique et formations FDFP.">
+    <title>Nos Prestations - Centre de Gestion Agréé | Ivoire Expert Consulting</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        .service-detail {
+            padding: 80px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .service-detail:last-child {
+            border-bottom: none;
+        }
+        
+        .service-detail-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .service-detail-content.reverse {
+            direction: rtl;
+        }
+        
+        .service-detail-content.reverse .service-detail-text {
+            direction: ltr;
+        }
+        
+        .service-detail-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .service-detail-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .service-detail-text h2 {
+            margin-bottom: 20px;
+        }
+        
+        .service-detail-text p {
+            margin-bottom: 15px;
+        }
+        
+        .service-features {
+            margin: 25px 0;
+        }
+        
+        .service-feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        
+        .service-feature i {
+            color: var(--primary-color);
+            margin-right: 15px;
+            min-width: 20px;
+        }
+        
+        .pricing-info {
+            background-color: var(--gray-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+        
+        .pricing-info h4 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        @media (max-width: 992px) {
+            .service-detail-content,
+            .service-detail-content.reverse {
+                grid-template-columns: 1fr;
+                direction: ltr;
+            }
+            
+            .service-detail {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo Centre de Gestion Agréé - Ivoire Expert Consulting">
+                <div class="logo-text">
+                    <span class="logo-name">Centre de Gestion Agréé</span>
+                    <span class="logo-tagline">Ivoire Expert Consulting</span>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html" class="active">Prestations</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="resources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Page Banner -->
+    <section class="hero" style="padding: 120px 0 60px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nos Prestations</h1>
+                <p>Découvrez nos services d'accompagnement comptable, fiscal, social et juridique adaptés aux besoins des TPE/PME et porteurs de projets en Côte d'Ivoire.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Overview -->
+    <section style="padding-bottom: 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Services</h2>
+                <p>Le Centre de Gestion Agréé - Ivoire Expert Consulting vous propose une gamme complète de services pour vous accompagner dans la gestion et le développement de votre entreprise.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Financial Statements Service -->
+    <section id="financial" class="service-detail">
+        <div class="container">
+            <div class="service-detail-content">
+                <div class="service-detail-text">
+                    <h2>Établissement des états financiers</h2>
+                    <p>Nous vous accompagnons dans l'établissement de vos états financiers conformes aux normes comptables en vigueur en Côte d'Ivoire et aux normes internationales.</p>
+                    <p>Nos experts comptables analysent vos documents et transactions pour produire des états financiers fiables et précis qui reflètent fidèlement la situation financière de votre entreprise.</p>
+                    
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Bilan comptable</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Compte de résultat</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Tableau de flux de trésorerie</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Notes annexes et états complémentaires</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Analyse financière et recommandations</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-info">
+                        <h4>Tarification</h4>
+                        <p>Nos tarifs pour l'établissement des états financiers varient en fonction de la taille et de la complexité de votre entreprise. Contactez-nous pour un devis personnalisé.</p>
+                    </div>
+                    
+                    <a href="contact.html" class="btn" style="margin-top: 20px;">Demander un devis</a>
+                </div>
+                
+                <div class="service-detail-image">
+                    <img src="images/service-financial.jpg" alt="Établissement des états financiers">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Fiscal Visa Service -->
+    <section id="visa" class="service-detail">
+        <div class="container">
+            <div class="service-detail-content reverse">
+                <div class="service-detail-text">
+                    <h2>Visa fiscal par un expert-comptable</h2>
+                    <p>Le visa fiscal est une attestation délivrée par un expert-comptable agréé qui certifie la conformité de vos déclarations fiscales aux dispositions légales et réglementaires en vigueur.</p>
+                    <p>Notre équipe d'experts-comptables agréés vous accompagne dans l'obtention de ce visa, garantissant ainsi la fiabilité et la conformité de vos déclarations fiscales.</p>
+                    
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Vérification de la conformité des déclarations fiscales</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Certification des états financiers</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Validation des déclarations d'impôts</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Conseil en optimisation fiscale légale</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Accompagnement en cas de contrôle fiscal</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-info">
+                        <h4>Tarification</h4>
+                        <p>Le coût du visa fiscal dépend de la nature et de la complexité de vos déclarations fiscales. Nos tarifs commencent à partir de 60 000 FCFA.</p>
+                    </div>
+                    
+                    <a href="contact.html" class="btn" style="margin-top: 20px;">Demander un devis</a>
+                </div>
+                
+                <div class="service-detail-image">
+                    <img src="images/service-visa.jpg" alt="Visa fiscal par un expert-comptable">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Accounting Assistance Service -->
+    <section id="accounting" class="service-detail">
+        <div class="container">
+            <div class="service-detail-content">
+                <div class="service-detail-text">
+                    <h2>Assistance comptable, fiscale et sociale</h2>
+                    <p>Notre service d'assistance comptable, fiscale et sociale vous permet de vous concentrer sur votre cœur de métier tout en bénéficiant d'un accompagnement professionnel pour la gestion administrative de votre entreprise.</p>
+                    <p>Nous prenons en charge l'ensemble des obligations comptables, fiscales et sociales de votre entreprise, y compris les déclarations CNPS (Caisse Nationale de Prévoyance Sociale).</p>
+                    
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Tenue de la comptabilité</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Établissement et dépôt des déclarations fiscales</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Gestion des déclarations sociales (CNPS)</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Établissement des bulletins de paie</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Conseil en gestion et optimisation</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-info">
+                        <h4>Tarification</h4>
+                        <p>Nos tarifs pour l'assistance comptable, fiscale et sociale sont adaptés à la taille et aux besoins spécifiques de votre entreprise. Contactez-nous pour un devis personnalisé.</p>
+                    </div>
+                    
+                    <a href="contact.html" class="btn" style="margin-top: 20px;">Demander un devis</a>
+                </div>
+                
+                <div class="service-detail-image">
+                    <img src="images/service-accounting.jpg" alt="Assistance comptable, fiscale et sociale">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Business Creation Service -->
+    <section id="creation" class="service-detail">
+        <div class="container">
+            <div class="service-detail-content reverse">
+                <div class="service-detail-text">
+                    <h2>Aide à la création d'entreprise</h2>
+                    <p>Vous avez un projet d'entreprise et vous souhaitez le concrétiser ? Notre équipe vous accompagne dans toutes les étapes de la création de votre entreprise, de l'idée à la réalisation.</p>
+                    <p>Nous vous conseillons sur la forme juridique la plus adaptée à votre projet, nous vous aidons à constituer votre dossier administratif et nous vous accompagnons dans les démarches d'immatriculation.</p>
+                    
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Étude de faisabilité et business plan</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Choix de la forme juridique</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Rédaction des statuts</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Démarches d'immatriculation</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Accompagnement post-création</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-info">
+                        <h4>Tarification</h4>
+                        <p>Nos tarifs pour l'aide à la création d'entreprise varient en fonction de la complexité de votre projet et des prestations demandées. Contactez-nous pour un devis personnalisé.</p>
+                    </div>
+                    
+                    <a href="contact.html" class="btn" style="margin-top: 20px;">Demander un devis</a>
+                </div>
+                
+                <div class="service-detail-image">
+                    <img src="images/service-creation.jpg" alt="Aide à la création d'entreprise">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Legal Assistance Service -->
+    <section id="legal" class="service-detail">
+        <div class="container">
+            <div class="service-detail-content">
+                <div class="service-detail-text">
+                    <h2>Assistance juridique et RH</h2>
+                    <p>Notre service d'assistance juridique et RH vous permet de sécuriser vos activités et de gérer efficacement vos ressources humaines, en conformité avec la législation en vigueur.</p>
+                    <p>Nous vous conseillons sur les aspects juridiques de votre entreprise et nous vous accompagnons dans la gestion de vos ressources humaines, de l'embauche à la rupture du contrat de travail.</p>
+                    
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Rédaction et révision de contrats</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Conseil en droit des sociétés</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Gestion des contentieux</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Gestion des ressources humaines</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Conseil en droit du travail</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-info">
+                        <h4>Tarification</h4>
+                        <p>Nos tarifs pour l'assistance juridique et RH sont adaptés à vos besoins spécifiques. Contactez-nous pour un devis personnalisé.</p>
+                    </div>
+                    
+                    <a href="contact.html" class="btn" style="margin-top: 20px;">Demander un devis</a>
+                </div>
+                
+                <div class="service-detail-image">
+                    <img src="images/service-legal.jpg" alt="Assistance juridique et RH">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Training Service -->
+    <section id="training" class="service-detail">
+        <div class="container">
+            <div class="service-detail-content reverse">
+                <div class="service-detail-text">
+                    <h2>Formations FDFP</h2>
+                    <p>Nous proposons des formations professionnelles certifiées par le Fonds de Développement de la Formation Professionnelle (FDFP) pour vous permettre de développer vos compétences et celles de vos collaborateurs.</p>
+                    <p>Nos formations sont dispensées par des experts dans leur domaine et sont adaptées aux besoins spécifiques des entreprises et des professionnels en Côte d'Ivoire.</p>
+                    
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Formations en comptabilité et finance</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Formations en fiscalité</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Formations en gestion d'entreprise</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Formations en droit des affaires</p>
+                        </div>
+                        <div class="service-feature">
+                            <i class="fas fa-check"></i>
+                            <p>Formations sur mesure</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing-info">
+                        <h4>Tarification</h4>
+                        <p>Nos tarifs pour les formations FDFP varient en fonction du type de formation, de sa durée et du nombre de participants. Contactez-nous pour un devis personnalisé.</p>
+                    </div>
+                    
+                    <a href="contact.html" class="btn" style="margin-top: 20px;">Demander un devis</a>
+                </div>
+                
+                <div class="service-detail-image">
+                    <img src="images/service-training.jpg" alt="Formations FDFP">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Call to Action Section -->
+    <section class="cta" style="background-color: var(--primary-color); color: var(--light-color); text-align: center; padding: 80px 0;">
+        <div class="container">
+            <h2 style="color: var(--light-color);">Besoin d'un accompagnement personnalisé?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Nos experts sont à votre disposition pour répondre à vos questions et vous proposer des solutions adaptées à vos besoins.</p>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <a href="contact.html" class="btn" style="background-color: var(--light-color); color: var(--primary-color);">Nous contacter</a>
+                <a href="tel:+2250141529922" class="btn btn-outline" style="border-color: var(--light-color); color: var(--light-color);">
+                    <i class="fas fa-phone-alt"></i> 01.41.52.99.22
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-about">
+                <img src="images/logo-white.png" alt="Logo Centre de Gestion Agréé - Ivoire Expert Consulting" class="footer-logo">
+                <p>Centre de Gestion Agréé - Ivoire Expert Consulting propose des prestations de gestion et d'accompagnement comptable, fiscal, social et juridique destinées aux TPE/PME et porteurs de projets.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-title">Liens rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Prestations</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="resources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="legal.html">Mentions légales</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-title">Contact</h3>
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <p>Abidjan, Côte d'Ivoire</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <a href="tel:+2250141529922">01.41.52.99.22</a>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <a href="mailto:contact@cgaivoireexpert.ci">contact@cgaivoireexpert.ci</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Centre de Gestion Agréé - Ivoire Expert Consulting. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
